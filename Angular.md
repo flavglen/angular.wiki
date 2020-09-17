@@ -21,9 +21,9 @@ Notes:
 ![](https://i.ibb.co/dQhJxxr/image.png)
 
 Notes: 
-Show only one menu item (left)
-hide table show widget
-Show user email on top navgation
+* Show only one menu item (left)
+* hide table show widget
+* Show user email on top navgation
 
 Note : Dashboard should be only one component for both admin / user
 
