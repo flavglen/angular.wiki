@@ -13,3 +13,4 @@
 
 * Problem 4 :  return object for  where developer name = 'Pooja'
 
+* Problem 5 : return true if all developers belong to 'infosys'  
