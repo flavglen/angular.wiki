@@ -1,4 +1,4 @@
-Problem  :  Extract {name,comapny } properties from below array
+* Problem  :  Extract **{name,comapny } **properties from below array
 
 `let data =  [`
 `{id: 5 ,name: 'Anusha' , company:  'infosys' , role:'deve'},`
