@@ -1,0 +1,8 @@
+Problem  :  Extract {name,comapny } properties from below array
+
+`let data =  [`
+`{id: 5 ,name: 'Anusha' , company:  'infosys' , role:'deve'},`
+`{id: 8 ,name: 'Glen' , company:  'TCS' , role:'deve'},`
+`{id: 2 ,name: 'Gaurav' , company:  'Wipro' , role:'deve'},`
+`{id: 33 ,name: 'Poojs' , company:  'infosys' , role:'deve'},`
+`]`
